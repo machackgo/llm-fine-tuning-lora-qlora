@@ -187,6 +187,10 @@ python scripts/evaluate.py --adapter MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8
 - **Libraries**: Hugging Face Transformers, PEFT, bitsandbytes, Datasets, rank_bm25.
 - **Methods**: Hu et al., *LoRA* (2021); Dettmers et al., *QLoRA* (2023); Robertson & Zaragoza, *BM25* (2009).
 
+## AI assistance
+
+This portfolio repository was prepared with the help of an AI coding assistant (Claude Code, Anthropic). The assistant helped re-implement the pipeline as a package, write the tests and documentation, and make the charts. I reviewed the code and checked it against the original run: it rebuilds the course evaluation split exactly and re-scores the released adapter. All reported results come from my original course run on a Colab T4.
+
 ## License
 
 Code: MIT (see [LICENSE](LICENSE)). The license covers only the code in this repository, not Gemma weights or the datasets.

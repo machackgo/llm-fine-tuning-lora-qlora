@@ -10,6 +10,10 @@ This was an individual assignment in WPI CS 554 (Natural Language Processing), F
 | Analysis and written discussion of results (basis of [findings.md](findings.md)) | Mohammed Mubashir Uddin Faraz | |
 | This repository's code (`src/`, `scripts/`, `tests/`) | Mohammed Mubashir Uddin Faraz | Written for this portfolio as a standalone re-implementation of the pipeline; it does not copy the course notebook. |
 
+## AI assistance
+
+The portfolio re-implementation, tests and documentation were written with the help of Claude Code (Anthropic) and reviewed by the author.
+
 ## Third-party components
 
 | Component | License / terms |

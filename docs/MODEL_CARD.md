@@ -97,6 +97,9 @@ abstain 68.0. With the original training prompt the results were EM 74.0 / F1 81
 - **English, Wikipedia-style passages only.** It has not been evaluated on other domains or languages.
 - It does not add factual knowledge. Without a passage it mostly refuses or guesses.
 
+## AI assistance
+The portfolio code and this card were prepared with the help of Claude Code (Anthropic). The adapter and all results come from the original course run.
+
 ## License
 
 This adapter is a Model Derivative of Gemma. Use is subject to the
