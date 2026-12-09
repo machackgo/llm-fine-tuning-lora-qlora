@@ -1,0 +1,32 @@
+{
+  "source": "Same course run (Colab T4). 150-question SciQ 'hard' subset and 12,241-paragraph library supplied by the course staff (not redistributed).",
+  "retriever": "BM25Okapi (rank_bm25), lower-cased word tokens",
+  "metric_denominator": "all 150 questions",
+  "settings": {
+    "closed-book": {"recall_at_k": 0.0,   "EM": 0.7,  "F1": 3.2,  "abstain_pct": 28.7},
+    "BM25 top-1":  {"recall_at_k": 77.3,  "EM": 80.7, "F1": 82.7, "abstain_pct": 2.7},
+    "BM25 top-3":  {"recall_at_k": 91.3,  "EM": 69.3, "F1": 75.8, "abstain_pct": 0.7},
+    "BM25 top-5":  {"recall_at_k": 93.3,  "EM": 58.7, "F1": 69.9, "abstain_pct": 2.0},
+    "oracle (gold paragraph)": {"recall_at_k": 100.0, "EM": 93.3, "F1": 94.6, "abstain_pct": 0.0}
+  },
+  "gold_at_rank_1_analysis": {
+    "questions": 116,
+    "top1_correct_top5_correct": 72,
+    "top1_correct_top5_wrong": 38,
+    "top1_wrong_top5_correct": 3,
+    "top1_wrong_top5_wrong": 3
+  },
+  "grid_2x2_EM": {
+    "k": 1,
+    "Base / no RAG": {"EM": 0.7, "F1": 3.2, "abstain_pct": 28.7},
+    "Base / RAG":    {"EM": 80.7, "F1": 82.7, "abstain_pct": 2.7},
+    "LoRA / no RAG": {"EM": 3.3, "F1": 4.2, "abstain_pct": 62.7},
+    "LoRA / RAG":    {"EM": 79.3, "F1": 82.8, "abstain_pct": 8.7}
+  },
+  "retrieval_misses_k1": {
+    "misses": 34,
+    "Base": {"EM_match": 11, "abstain": 4, "wrong_guess": 19},
+    "LoRA": {"EM_match": 11, "abstain": 13, "wrong_guess": 10},
+    "base_wrong_guess_to_lora_abstain": 9
+  }
+}

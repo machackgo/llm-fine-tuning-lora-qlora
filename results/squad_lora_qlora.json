@@ -1,0 +1,16 @@
+{
+  "source": "Course run on Google Colab, NVIDIA T4 (16 GB), Sept-Oct 2026. Executed notebook not redistributed (course material); see docs/RESULTS_PROVENANCE.md.",
+  "eval_set": "100 SQuAD v2.0 validation rows: 50 answerable (EM/F1 denominator) + 50 no-answer (abstain % denominator)",
+  "decoding": "greedy, max_new_tokens=32, same prompt for every system",
+  "systems": {
+    "Base (Gemma-3-1B-it)": {"EM": 64.0, "F1": 79.4, "abstain_pct": 24.0},
+    "LoRA r=8":  {"EM": 74.0, "F1": 80.1, "abstain_pct": 74.0, "trainable_params": 6522880, "trainable_pct": 0.65, "loaded_weights_gb": 1.86, "peak_vram_gb": 9.76, "train_minutes": 9.9, "train_loss_first": 2.915, "train_loss_last": 0.203},
+    "QLoRA r=8": {"EM": 66.0, "F1": 73.8, "abstain_pct": 74.0, "trainable_params": 6522880, "trainable_pct": 0.99, "loaded_weights_gb": 1.47, "peak_vram_gb": 9.00, "train_minutes": 11.6, "train_loss_first": 3.682, "train_loss_last": 0.188}
+  },
+  "notes": [
+    "trainable_pct for QLoRA is larger only because 4-bit weights are packed and count as fewer parameters.",
+    "Metric values and losses were identical in three separate full runs; training minutes varied (LoRA 9.9-11.0, QLoRA 11.6-12.4). Values above are from the final run.",
+    "Per-row changes Base -> LoRA (answerable: EM; no-answer: refusal): 32 rows improved, 2 regressed (EVAL ids 5 and 37).",
+    "3 answerable questions that the base model answered were refused by LoRA."
+  ]
+}
