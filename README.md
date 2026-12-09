@@ -173,7 +173,11 @@ python scripts/rag_eval.py --library data/sciq_library.json --adapter runs/lora/
 
 ## Model weights
 
-The trained LoRA adapter (25 MB, `adapter_model.safetensors`) is prepared for a Hugging Face model repository with a model card in [docs/MODEL_CARD.md](docs/MODEL_CARD.md). The QLoRA adapter was not saved after the course run, so only the LoRA adapter is available.
+The trained LoRA adapter (25 MB) is on Hugging Face: **[MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8](https://huggingface.co/MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8)** (model card: [docs/MODEL_CARD.md](docs/MODEL_CARD.md)). I checked that it loads from the Hub and reproduces the reported behaviour. The QLoRA adapter was not saved after the course run, so only the LoRA adapter is available.
+
+```bash
+python scripts/evaluate.py --adapter MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8
+```
 
 ## Attribution
 
